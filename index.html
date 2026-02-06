@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Business</title>
+    </head>
+<style>
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    flex: 1 1 250px;
+    border-left: 5px solid #222;
+}
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+    }
+
+    header {
+        background-color: #222;
+        color: white;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    h1, h2 {
+        margin-bottom: 10px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    li {
+        background: #f4f4f4;
+        margin-bottom: 10px;
+        padding: 10px;
+        border-left: 5px solid #222;
+    }
+
+    footer {
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+
+    /* Make it responsive */
+    @media (max-width: 600px) {
+        body {
+            padding: 10px;
+        }
+        header, footer {
+            padding: 20px 10px;
+        }
+    }
+</style>
+
+    <body>
+       <body>
+    <header>
+        <h1>My Business Name</h1>
+        <p>We provide amazing services for our customers!</p>
+    </header>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="card">Service 1</div>
+            <div class="card">Service 2</div>
+            <div class="card">Service 3</div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Write something about your business here.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: example@email.com</p>
+        <p>Phone: 000-000-0000</p>
+</html>
